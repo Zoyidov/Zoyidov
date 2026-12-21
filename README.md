@@ -3,8 +3,8 @@
 </picture>
 
 <p align="center">
-  <a href="https://zoyidov.website"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-zoyidov.website-4fd1c5?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0f1a2a"></a>
-  <a href="https://pub.dev/packages/uz_car_number_picker"><img alt="pub.dev" src="https://img.shields.io/pub/v/uz_car_number_picker?style=for-the-badge&logo=dart&logoColor=white&label=pub.dev&color=0175C2&labelColor=0f1a2a"></a>
+  <a href="https://t.me/zoyidov_nurmuxammad"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-@zoyidov__nurmuxammad-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0f1a2a"></a>
+  <a href="https://instagram.com/zoyidov_nurmuxammad"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-@zoyidov__nurmuxammad-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0f1a2a"></a>
   <a href="https://github.com/Zoyidov?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/Zoyidov?style=for-the-badge&logo=github&logoColor=white&color=24384d&labelColor=0f1a2a"></a>
 </p>
 
