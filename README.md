@@ -58,9 +58,9 @@ My main product repositories are private. Each card links to a public showcase w
 ## Contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zoyidov/Zoyidov/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zoyidov/Zoyidov/output/snake.svg">
-  <img alt="Contribution graph" src="https://raw.githubusercontent.com/Zoyidov/Zoyidov/output/snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zoyidov/Zoyidov/output/snake-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zoyidov/Zoyidov/output/snake.svg?v=2">
+  <img alt="Contribution graph" src="https://raw.githubusercontent.com/Zoyidov/Zoyidov/output/snake.svg?v=2">
 </picture>
 
 <details>
