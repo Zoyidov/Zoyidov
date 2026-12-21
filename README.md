@@ -10,25 +10,47 @@
 
 ## Salom, I'm Nurmuxammad 👋
 
-I'm a **Flutter developer from Fergana, Uzbekistan**, building mobile apps and reusable tools with **Dart**. I care about useful features, clear interfaces, and the details that make an app feel right on both iOS and Android.
+I'm a **Flutter developer from Namangan, Uzbekistan** 🇺🇿, building mobile apps with **Dart** for iOS and Android. I care about useful features, clear interfaces, and the small details that make an app feel right on both platforms.
 
-- 📱 Shipping product apps for **iOS and Android** with one Flutter codebase
-- 🧩 Publishing reusable widgets — see **[uz_car_number_picker](https://pub.dev/packages/uz_car_number_picker)** on pub.dev
-- 🗺️ Comfortable with maps, booking flows, localization (🇺🇿 🇷🇺 🇬🇧) and API-driven UIs
-- 🤖 Using **Python** for bot projects
+```dart
+class Nurmuxammad {
+  final location  = 'Namangan, Uzbekistan';
+  final role      = 'Flutter Developer';
+  final platforms = ['iOS', 'Android'];
+  final strengths = ['Booking flows', 'Maps', 'API-driven UIs', 'Localization'];
+  final locales   = ['uz', 'ru', 'en'];
+  final extras    = ['Python bots'];
+}
+```
 
 ## 🛠 Tech stack
 
-<p>
-  <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white">
-  <img alt="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white">
-  <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white">
-  <img alt="iOS" src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white">
-  <img alt="Google Maps" src="https://img.shields.io/badge/Google%20Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white">
-  <img alt="REST APIs" src="https://img.shields.io/badge/REST%20APIs-24384d?style=flat-square&logo=postman&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
-</p>
+<table>
+  <tr>
+    <td><b>📱 Mobile</b></td>
+    <td>
+      <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white">
+      <img alt="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white">
+      <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white">
+      <img alt="iOS" src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <td><b>🗺️ Maps &amp; APIs</b></td>
+    <td>
+      <img alt="Google Maps" src="https://img.shields.io/badge/Google%20Maps-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white">
+      <img alt="Yandex Maps" src="https://img.shields.io/badge/Yandex%20Maps-FC3F1D?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiAyYTcgNyAwIDAgMC03IDdjMCA1LjI1IDcgMTMgNyAxM3M3LTcuNzUgNy0xM2E3IDcgMCAwIDAtNy03em0wIDkuNUEyLjUgMi41IDAgMSAxIDEyIDYuNWEyLjUgMi41IDAgMCAxIDAgNXoiLz48L3N2Zz4%3D">
+      <img alt="REST APIs" src="https://img.shields.io/badge/REST%20APIs-24384D?style=for-the-badge&logo=postman&logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <td><b>🧰 Also</b></td>
+    <td>
+      <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+      <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+    </td>
+  </tr>
+</table>
 
 ## 🚀 Selected products
 
@@ -45,19 +67,6 @@ My main product repositories are private. Each card links to a public showcase w
   </tr>
 </table>
 
-## 📦 Open source
-
-**[Uzbekistan Car Number Picker](https://github.com/Zoyidov/uz_car_number_picker)** &nbsp;
-<a href="https://pub.dev/packages/uz_car_number_picker"><img alt="pub version" src="https://img.shields.io/pub/v/uz_car_number_picker?style=flat-square&logo=dart&color=0175C2"></a>
-<a href="https://pub.dev/packages/uz_car_number_picker/score"><img alt="pub likes" src="https://img.shields.io/pub/likes/uz_car_number_picker?style=flat-square&color=4fd1c5"></a>
-<a href="https://github.com/Zoyidov/uz_car_number_picker"><img alt="stars" src="https://img.shields.io/github/stars/Zoyidov/uz_car_number_picker?style=flat-square&logo=github&color=24384d"></a>
-
-A customizable Flutter license-plate picker with regional selection and Uzbek, Russian and English support.
-
-```bash
-flutter pub add uz_car_number_picker
-```
-
 ## 🐍 Contributions
 
 <picture>
@@ -70,7 +79,7 @@ flutter pub add uz_car_number_picker
 <summary><b>🇺🇿 O‘zbekcha</b></summary>
 <br>
 
-Salom! Men Farg‘onalik Flutter dasturchiman — iOS va Android uchun ilovalar yarataman. Asosiy loyihalarim: **Bron.uz**, **Barberix**, **Dogi POS** va **Qadrdon**. Yuqoridagi kartalarda ularning kodini ochmasdan tayyorlangan taqdimotlari bor. Ochiq kodli paketim — [uz_car_number_picker](https://pub.dev/packages/uz_car_number_picker).
+Salom! Men Namanganlik Flutter dasturchiman — iOS va Android uchun ilovalar yarataman. Asosiy loyihalarim: **Bron.uz**, **Barberix**, **Dogi POS** va **Qadrdon**. Yuqoridagi kartalarda ularning kodini ochmasdan tayyorlangan taqdimotlari bor.
 
 </details>
 
