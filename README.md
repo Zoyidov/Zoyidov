@@ -1,5 +1,5 @@
 <picture>
-  <img alt="Nurmuxammad Zoyidov — Flutter and Dart developer building iOS and Android apps" src="./assets/header-winter.svg" width="100%">
+  <img alt="Nurmuxammad Zoyidov — Flutter and Dart developer building iOS and Android apps" src="./assets/header-winter-v2.svg" width="100%">
 </picture>
 
 <p align="center">
