@@ -10,11 +10,10 @@
 
 ## Salom, I'm Nurmuxammad 👋
 
-I'm a **Flutter developer from Namangan, Uzbekistan** 🇺🇿, building mobile apps with **Dart** for iOS and Android. I care about useful features, clear interfaces, and the small details that make an app feel right on both platforms.
+I'm a **Flutter developer from Uzbekistan** 🇺🇿, building mobile apps with **Dart** for iOS and Android. I care about useful features, clear interfaces, and the small details that make an app feel right on both platforms.
 
 ```dart
 class Nurmuxammad {
-  final location  = 'Namangan, Uzbekistan';
   final role      = 'Flutter Developer';
   final platforms = ['iOS', 'Android'];
   final strengths = ['Booking flows', 'Maps', 'API-driven UIs', 'Localization'];
@@ -79,7 +78,7 @@ My main product repositories are private. Each card links to a public showcase w
 <summary><b>🇺🇿 O‘zbekcha</b></summary>
 <br>
 
-Salom! Men Namanganlik Flutter dasturchiman — iOS va Android uchun ilovalar yarataman. Asosiy loyihalarim: **Bron.uz**, **Barberix**, **Dogi POS** va **Qadrdon**. Yuqoridagi kartalarda ularning kodini ochmasdan tayyorlangan taqdimotlari bor.
+Salom! Men Flutter dasturchiman — iOS va Android uchun ilovalar yarataman. Asosiy loyihalarim: **Bron.uz**, **Barberix**, **Dogi POS** va **Qadrdon**. Yuqoridagi kartalarda ularning kodini ochmasdan tayyorlangan taqdimotlari bor.
 
 </details>
 
